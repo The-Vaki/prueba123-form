@@ -1,0 +1,188 @@
+{
+  "common": {
+    "next": "次へ",
+    "previous": "前へ",
+    "save": "進捗を保存",
+    "submit": "登録を送信",
+    "reset": "フォームをリセット",
+    "required": "必須",
+    "optional": "任意",
+    "loading": "読み込み中...",
+    "error": "エラー",
+    "success": "成功"
+  },
+  "navigation": {
+    "step": "ステップ{{current}}/{{total}}"
+  },
+  "form": {
+    "title": "会社登録",
+    "subtitle": "6つの簡単なステップでビジネス登録を完了",
+    "resetConfirm": "フォームをリセットしてもよろしいですか？すべてのデータが失われます。",
+    "validation": {
+      "required": "この項目は必須です",
+      "email": "有効なメールアドレスを入力してください",
+      "phone": "有効な電話番号を入力してください",
+      "password": {
+        "minLength": "パスワードは8文字以上である必要があります",
+        "noMatch": "パスワードが一致しません"
+      },
+      "categories": "少なくとも1つのビジネスカテゴリを選択してください",
+      "sectors": "少なくとも1つのビジネスセクターを選択してください",
+      "terms": "利用規約に同意する必要があります",
+      "privacy": "プライバシーポリシーに同意する必要があります"
+    }
+  },
+  "steps": {
+    "basic": {
+      "title": "基本情報",
+      "subtitle": "会社の基本事項",
+      "heading": "基本的な会社情報",
+      "description": "会社の基本的な詳細から始めましょう。",
+      "companyName": "会社名",
+      "registrationNumber": "登録番号",
+      "establishmentDate": "設立日",
+      "website": "ウェブサイト",
+      "companySize": "会社規模",
+      "sizes": {
+        "startup": "スタートアップ（1-10名）",
+        "small": "小企業（11-50名）",
+        "medium": "中企業（51-250名）",
+        "large": "大企業（251-1000名）",
+        "enterprise": "企業（1000名以上）"
+      },
+      "placeholders": {
+        "companyName": "会社名を入力してください",
+        "registrationNumber": "登録番号を入力してください",
+        "website": "https://www.example.com"
+      }
+    },
+    "contact": {
+      "title": "連絡先",
+      "subtitle": "連絡先詳細",
+      "heading": "連絡先詳細",
+      "description": "会社の連絡先情報と住所を提供してください。",
+      "email": "ビジネスメール",
+      "phone": "電話番号",
+      "address": "ビジネス住所",
+      "street": "住所",
+      "city": "市区町村",
+      "state": "都道府県",
+      "zipCode": "郵便番号",
+      "country": "国",
+      "placeholders": {
+        "email": "business@company.com",
+        "phone": "+81 (555) 123-4567",
+        "street": "ビジネス通り123番地、100号室",
+        "city": "東京",
+        "state": "東京都",
+        "zipCode": "100-0001",
+        "country": "国を選択"
+      },
+      "countries": {
+        "US": "アメリカ合衆国",
+        "CA": "カナダ",
+        "GB": "イギリス",
+        "DE": "ドイツ",
+        "FR": "フランス",
+        "AU": "オーストラリア",
+        "JP": "日本",
+        "IN": "インド"
+      }
+    },
+    "classification": {
+      "title": "分類",
+      "subtitle": "ビジネスタイプ",
+      "heading": "ビジネス分類",
+      "description": "サービスと専門知識を分類して、ビジネスをより良く理解できるようにしてください。",
+      "categories": "ビジネスカテゴリ",
+      "sectors": "ビジネスセクター",
+      "description_field": "会社説明",
+      "keywords": "キーワードとタグ",
+      "placeholders": {
+        "categories": "ビジネスカテゴリを選択...",
+        "sectors": "ビジネスセクターを選択...",
+        "description": "会社のミッション、サービス、価値提案を説明してください...",
+        "keywords": "関連キーワードを追加..."
+      },
+      "characterCount": "{{count}}/500文字"
+    },
+    "documents": {
+      "title": "書類",
+      "subtitle": "法的コンプライアンス",
+      "heading": "書類とコンプライアンス",
+      "description": "必要な書類をアップロードし、利用規約に同意してください。",
+      "upload": "会社書類",
+      "uploadDescription": "クリックしてアップロードまたはドラッグ&ドロップ",
+      "uploadFormats": "PDF、DOC、DOCX、JPG、PNG各10MBまで",
+      "compliance": "法的コンプライアンス",
+      "terms": "利用規約に同意します",
+      "privacy": "プライバシーポリシーに同意します",
+      "termsText": "このボックスをチェックすることで、利用規約に同意し、規約を読んで理解したことを確認します。",
+      "privacyText": "このボックスをチェックすることで、プライバシーポリシーに同意し、個人データの収集と処理に同意します。",
+      "requirements": {
+        "title": "書類要件",
+        "items": [
+          "法人設立証明書または定款",
+          "事業許可証（該当する場合）",
+          "税務識別番号関連書類",
+          "登録事業所住所の証明",
+          "追加の規制証明書（該当する場合）"
+        ]
+      }
+    },
+    "additional": {
+      "title": "追加情報",
+      "subtitle": "追加詳細",
+      "heading": "追加情報",
+      "description": "追加詳細とアカウント設定でプロフィールを完成させてください。",
+      "employeeCount": "従業員数",
+      "revenueRange": "年間売上範囲",
+      "accountSetup": "アカウント設定",
+      "password": "パスワード",
+      "confirmPassword": "パスワード確認",
+      "passwordStrength": "パスワード強度",
+      "almostThere": "🎉 もうすぐ完了です！",
+      "almostThereText": "会社登録の完了まであと一歩です。このステップの後、最終送信前にすべての情報を確認できます。",
+      "placeholders": {
+        "password": "安全なパスワードを作成",
+        "confirmPassword": "パスワードを確認"
+      },
+      "passwordStrengthLabels": {
+        "veryWeak": "非常に弱い",
+        "weak": "弱い",
+        "good": "良い",
+        "strong": "強い"
+      },
+      "revenueRanges": [
+        "< $100K",
+        "$100K - $500K",
+        "$500K - $1M",
+        "$1M - $5M",
+        "$5M - $10M",
+        "$10M - $50M",
+        "$50M - $100M",
+        "$100M+"
+      ]
+    },
+    "review": {
+      "title": "確認",
+      "subtitle": "最終チェック",
+      "heading": "確認と送信",
+      "description": "登録を送信する前にすべての情報を確認してください。",
+      "sections": {
+        "basic": "基本情報",
+        "contact": "連絡先詳細",
+        "classification": "ビジネス分類",
+        "additional": "追加情報",
+        "documents": "アップロード済み書類"
+      },
+      "readyToSubmit": "🚀 送信準備完了！",
+      "readyToSubmitText": "会社登録が完了し、送信準備が整いました。送信後、登録詳細を含む確認メールを受信します。"
+    }
+  },
+  "success": {
+    "title": "登録が送信されました！",
+    "message": "会社登録が正常に送信されました。まもなく確認メールを受信します。",
+    "submitAnother": "別の登録を送信"
+  }
+}

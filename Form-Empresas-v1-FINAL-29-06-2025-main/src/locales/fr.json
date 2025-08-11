@@ -1,0 +1,188 @@
+{
+  "common": {
+    "next": "Suivant",
+    "previous": "Précédent",
+    "save": "Sauvegarder le progrès",
+    "submit": "Soumettre l'inscription",
+    "reset": "Réinitialiser le formulaire",
+    "required": "Requis",
+    "optional": "Optionnel",
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "success": "Succès"
+  },
+  "navigation": {
+    "step": "Étape {{current}} sur {{total}}"
+  },
+  "form": {
+    "title": "Inscription d'entreprise",
+    "subtitle": "Complétez l'inscription de votre entreprise en 6 étapes faciles",
+    "resetConfirm": "Êtes-vous sûr de vouloir réinitialiser le formulaire ? Toutes les données seront perdues.",
+    "validation": {
+      "required": "Ce champ est requis",
+      "email": "Veuillez saisir une adresse e-mail valide",
+      "phone": "Veuillez saisir un numéro de téléphone valide",
+      "password": {
+        "minLength": "Le mot de passe doit contenir au moins 8 caractères",
+        "noMatch": "Les mots de passe ne correspondent pas"
+      },
+      "categories": "Veuillez sélectionner au moins une catégorie d'entreprise",
+      "sectors": "Veuillez sélectionner au moins un secteur d'activité",
+      "terms": "Vous devez accepter les termes et conditions",
+      "privacy": "Vous devez accepter la politique de confidentialité"
+    }
+  },
+  "steps": {
+    "basic": {
+      "title": "Info de base",
+      "subtitle": "Bases de l'entreprise",
+      "heading": "Informations de base de l'entreprise",
+      "description": "Commençons par les détails essentiels de votre entreprise.",
+      "companyName": "Nom de l'entreprise",
+      "registrationNumber": "Numéro d'inscription",
+      "establishmentDate": "Date d'établissement",
+      "website": "Site web",
+      "companySize": "Taille de l'entreprise",
+      "sizes": {
+        "startup": "Startup (1-10 employés)",
+        "small": "Petite (11-50 employés)",
+        "medium": "Moyenne (51-250 employés)",
+        "large": "Grande (251-1000 employés)",
+        "enterprise": "Entreprise (1000+ employés)"
+      },
+      "placeholders": {
+        "companyName": "Saisissez le nom de votre entreprise",
+        "registrationNumber": "Saisissez le numéro d'inscription",
+        "website": "https://www.exemple.com"
+      }
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Détails de contact",
+      "heading": "Détails de contact",
+      "description": "Fournissez les informations de contact et l'adresse de votre entreprise.",
+      "email": "E-mail professionnel",
+      "phone": "Numéro de téléphone",
+      "address": "Adresse professionnelle",
+      "street": "Adresse de la rue",
+      "city": "Ville",
+      "state": "État",
+      "zipCode": "Code postal",
+      "country": "Pays",
+      "placeholders": {
+        "email": "entreprise@societe.com",
+        "phone": "+33 (555) 123-4567",
+        "street": "123 Rue des Affaires, Bureau 100",
+        "city": "Paris",
+        "state": "Île-de-France",
+        "zipCode": "75001",
+        "country": "Sélectionner le pays"
+      },
+      "countries": {
+        "US": "États-Unis",
+        "CA": "Canada",
+        "GB": "Royaume-Uni",
+        "DE": "Allemagne",
+        "FR": "France",
+        "AU": "Australie",
+        "JP": "Japon",
+        "IN": "Inde"
+      }
+    },
+    "classification": {
+      "title": "Classification",
+      "subtitle": "Type d'entreprise",
+      "heading": "Classification d'entreprise",
+      "description": "Aidez-nous à mieux comprendre votre entreprise en catégorisant vos services et votre expertise.",
+      "categories": "Catégories d'entreprise",
+      "sectors": "Secteurs d'activité",
+      "description_field": "Description de l'entreprise",
+      "keywords": "Mots-clés et étiquettes",
+      "placeholders": {
+        "categories": "Sélectionner les catégories d'entreprise...",
+        "sectors": "Sélectionner les secteurs d'activité...",
+        "description": "Décrivez la mission, les services et la proposition de valeur de votre entreprise...",
+        "keywords": "Ajouter des mots-clés pertinents..."
+      },
+      "characterCount": "{{count}}/500 caractères"
+    },
+    "documents": {
+      "title": "Documents",
+      "subtitle": "Conformité légale",
+      "heading": "Documents et conformité",
+      "description": "Téléchargez les documents requis et acceptez les termes et conditions.",
+      "upload": "Documents de l'entreprise",
+      "uploadDescription": "Cliquez pour télécharger ou glissez-déposez",
+      "uploadFormats": "PDF, DOC, DOCX, JPG, PNG jusqu'à 10 Mo chacun",
+      "compliance": "Conformité légale",
+      "terms": "J'accepte les termes et conditions",
+      "privacy": "J'accepte la politique de confidentialité",
+      "termsText": "En cochant cette case, vous acceptez nos conditions de service et reconnaissez avoir lu et compris nos termes.",
+      "privacyText": "En cochant cette case, vous consentez à notre politique de confidentialité et acceptez la collecte et le traitement de vos données personnelles.",
+      "requirements": {
+        "title": "Exigences documentaires",
+        "items": [
+          "Certificat de constitution ou statuts",
+          "Licence commerciale (le cas échéant)",
+          "Documentation du numéro d'identification fiscale",
+          "Preuve d'adresse commerciale enregistrée",
+          "Certificats réglementaires supplémentaires (le cas échéant)"
+        ]
+      }
+    },
+    "additional": {
+      "title": "Supplémentaire",
+      "subtitle": "Détails supplémentaires",
+      "heading": "Informations supplémentaires",
+      "description": "Complétez votre profil avec des détails supplémentaires et la configuration du compte.",
+      "employeeCount": "Nombre d'employés",
+      "revenueRange": "Fourchette de revenus annuels",
+      "accountSetup": "Configuration du compte",
+      "password": "Mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "passwordStrength": "Force du mot de passe",
+      "almostThere": "🎉 Presque terminé !",
+      "almostThereText": "Vous n'êtes qu'à une étape de terminer l'inscription de votre entreprise. Après cette étape, vous pourrez examiner toutes vos informations avant la soumission finale.",
+      "placeholders": {
+        "password": "Créer un mot de passe sécurisé",
+        "confirmPassword": "Confirmer votre mot de passe"
+      },
+      "passwordStrengthLabels": {
+        "veryWeak": "Très faible",
+        "weak": "Faible",
+        "good": "Bon",
+        "strong": "Fort"
+      },
+      "revenueRanges": [
+        "< $100K",
+        "$100K - $500K",
+        "$500K - $1M",
+        "$1M - $5M",
+        "$5M - $10M",
+        "$10M - $50M",
+        "$50M - $100M",
+        "$100M+"
+      ]
+    },
+    "review": {
+      "title": "Révision",
+      "subtitle": "Vérification finale",
+      "heading": "Révision et soumission",
+      "description": "Veuillez examiner toutes les informations avant de soumettre votre inscription.",
+      "sections": {
+        "basic": "Informations de base",
+        "contact": "Détails de contact",
+        "classification": "Classification d'entreprise",
+        "additional": "Informations supplémentaires",
+        "documents": "Documents téléchargés"
+      },
+      "readyToSubmit": "🚀 Prêt à soumettre !",
+      "readyToSubmitText": "L'inscription de votre entreprise est complète et prête à être soumise. Une fois soumise, vous recevrez un e-mail de confirmation avec les détails de votre inscription."
+    }
+  },
+  "success": {
+    "title": "Inscription soumise !",
+    "message": "L'inscription de votre entreprise a été soumise avec succès. Vous recevrez un e-mail de confirmation sous peu.",
+    "submitAnother": "Soumettre une autre inscription"
+  }
+}

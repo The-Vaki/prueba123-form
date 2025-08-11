@@ -1,0 +1,188 @@
+{
+  "common": {
+    "next": "下一步",
+    "previous": "上一步",
+    "save": "保存进度",
+    "submit": "提交注册",
+    "reset": "重置表单",
+    "required": "必填",
+    "optional": "可选",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功"
+  },
+  "navigation": {
+    "step": "第{{current}}步，共{{total}}步"
+  },
+  "form": {
+    "title": "公司注册",
+    "subtitle": "通过6个简单步骤完成您的企业注册",
+    "resetConfirm": "您确定要重置表单吗？所有数据将丢失。",
+    "validation": {
+      "required": "此字段为必填项",
+      "email": "请输入有效的电子邮件地址",
+      "phone": "请输入有效的电话号码",
+      "password": {
+        "minLength": "密码必须至少8个字符",
+        "noMatch": "密码不匹配"
+      },
+      "categories": "请至少选择一个业务类别",
+      "sectors": "请至少选择一个业务领域",
+      "terms": "您必须接受条款和条件",
+      "privacy": "您必须接受隐私政策"
+    }
+  },
+  "steps": {
+    "basic": {
+      "title": "基本信息",
+      "subtitle": "公司基础",
+      "heading": "基本公司信息",
+      "description": "让我们从您公司的基本详细信息开始。",
+      "companyName": "公司名称",
+      "registrationNumber": "注册号码",
+      "establishmentDate": "成立日期",
+      "website": "网站",
+      "companySize": "公司规模",
+      "sizes": {
+        "startup": "初创公司（1-10名员工）",
+        "small": "小型（11-50名员工）",
+        "medium": "中型（51-250名员工）",
+        "large": "大型（251-1000名员工）",
+        "enterprise": "企业（1000+名员工）"
+      },
+      "placeholders": {
+        "companyName": "输入您的公司名称",
+        "registrationNumber": "输入注册号码",
+        "website": "https://www.example.com"
+      }
+    },
+    "contact": {
+      "title": "联系方式",
+      "subtitle": "联系详情",
+      "heading": "联系详情",
+      "description": "提供您公司的联系信息和地址。",
+      "email": "企业邮箱",
+      "phone": "电话号码",
+      "address": "企业地址",
+      "street": "街道地址",
+      "city": "城市",
+      "state": "省/州",
+      "zipCode": "邮政编码",
+      "country": "国家",
+      "placeholders": {
+        "email": "business@company.com",
+        "phone": "+86 (555) 123-4567",
+        "street": "商业街123号，100室",
+        "city": "北京",
+        "state": "北京",
+        "zipCode": "100001",
+        "country": "选择国家"
+      },
+      "countries": {
+        "US": "美国",
+        "CA": "加拿大",
+        "GB": "英国",
+        "DE": "德国",
+        "FR": "法国",
+        "AU": "澳大利亚",
+        "JP": "日本",
+        "IN": "印度"
+      }
+    },
+    "classification": {
+      "title": "分类",
+      "subtitle": "业务类型",
+      "heading": "业务分类",
+      "description": "通过对您的服务和专业知识进行分类，帮助我们更好地了解您的业务。",
+      "categories": "业务类别",
+      "sectors": "业务领域",
+      "description_field": "公司描述",
+      "keywords": "关键词和标签",
+      "placeholders": {
+        "categories": "选择业务类别...",
+        "sectors": "选择业务领域...",
+        "description": "描述您公司的使命、服务和价值主张...",
+        "keywords": "添加相关关键词..."
+      },
+      "characterCount": "{{count}}/500字符"
+    },
+    "documents": {
+      "title": "文档",
+      "subtitle": "法律合规",
+      "heading": "文档和合规",
+      "description": "上传所需文档并接受条款和条件。",
+      "upload": "公司文档",
+      "uploadDescription": "点击上传或拖放",
+      "uploadFormats": "PDF、DOC、DOCX、JPG、PNG，每个文件最大10MB",
+      "compliance": "法律合规",
+      "terms": "我接受条款和条件",
+      "privacy": "我接受隐私政策",
+      "termsText": "通过勾选此框，您同意我们的服务条款并确认您已阅读并理解我们的条款。",
+      "privacyText": "通过勾选此框，您同意我们的隐私政策并同意收集和处理您的个人数据。",
+      "requirements": {
+        "title": "文档要求",
+        "items": [
+          "公司注册证书或组织章程",
+          "营业执照（如适用）",
+          "税务识别号文档",
+          "注册企业地址证明",
+          "其他监管证书（如适用）"
+        ]
+      }
+    },
+    "additional": {
+      "title": "附加信息",
+      "subtitle": "额外详情",
+      "heading": "附加信息",
+      "description": "通过附加详情和账户设置完善您的档案。",
+      "employeeCount": "员工数量",
+      "revenueRange": "年收入范围",
+      "accountSetup": "账户设置",
+      "password": "密码",
+      "confirmPassword": "确认密码",
+      "passwordStrength": "密码强度",
+      "almostThere": "🎉 快完成了！",
+      "almostThereText": "您距离完成公司注册只有一步之遥。完成此步骤后，您将能够在最终提交前查看所有信息。",
+      "placeholders": {
+        "password": "创建安全密码",
+        "confirmPassword": "确认您的密码"
+      },
+      "passwordStrengthLabels": {
+        "veryWeak": "非常弱",
+        "weak": "弱",
+        "good": "良好",
+        "strong": "强"
+      },
+      "revenueRanges": [
+        "< $100K",
+        "$100K - $500K",
+        "$500K - $1M",
+        "$1M - $5M",
+        "$5M - $10M",
+        "$10M - $50M",
+        "$50M - $100M",
+        "$100M+"
+      ]
+    },
+    "review": {
+      "title": "审核",
+      "subtitle": "最终检查",
+      "heading": "审核和提交",
+      "description": "请在提交注册前审核所有信息。",
+      "sections": {
+        "basic": "基本信息",
+        "contact": "联系详情",
+        "classification": "业务分类",
+        "additional": "附加信息",
+        "documents": "已上传文档"
+      },
+      "readyToSubmit": "🚀 准备提交！",
+      "readyToSubmitText": "您的公司注册已完成并准备提交。提交后，您将收到包含注册详情的确认邮件。"
+    }
+  },
+  "success": {
+    "title": "注册已提交！",
+    "message": "您的公司注册已成功提交。您将很快收到确认邮件。",
+    "submitAnother": "提交另一个注册"
+  }
+}

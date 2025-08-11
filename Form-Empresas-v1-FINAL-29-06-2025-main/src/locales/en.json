@@ -1,0 +1,188 @@
+{
+  "common": {
+    "next": "Next",
+    "previous": "Previous",
+    "save": "Save Progress",
+    "submit": "Submit Registration",
+    "reset": "Reset Form",
+    "required": "Required",
+    "optional": "Optional",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "navigation": {
+    "step": "Step {{current}} of {{total}}"
+  },
+  "form": {
+    "title": "Company Registration",
+    "subtitle": "Complete your business registration in 6 easy steps",
+    "resetConfirm": "Are you sure you want to reset the form? All data will be lost.",
+    "validation": {
+      "required": "This field is required",
+      "email": "Please enter a valid email address",
+      "phone": "Please enter a valid phone number",
+      "password": {
+        "minLength": "Password must be at least 8 characters long",
+        "noMatch": "Passwords do not match"
+      },
+      "categories": "Please select at least one business category",
+      "sectors": "Please select at least one business sector",
+      "terms": "You must accept the terms and conditions",
+      "privacy": "You must accept the privacy policy"
+    }
+  },
+  "steps": {
+    "basic": {
+      "title": "Basic Info",
+      "subtitle": "Company basics",
+      "heading": "Basic Company Information",
+      "description": "Let's start with the essential details about your company.",
+      "companyName": "Company Name",
+      "registrationNumber": "Registration Number",
+      "establishmentDate": "Establishment Date",
+      "website": "Website",
+      "companySize": "Company Size",
+      "sizes": {
+        "startup": "Startup (1-10 employees)",
+        "small": "Small (11-50 employees)",
+        "medium": "Medium (51-250 employees)",
+        "large": "Large (251-1000 employees)",
+        "enterprise": "Enterprise (1000+ employees)"
+      },
+      "placeholders": {
+        "companyName": "Enter your company name",
+        "registrationNumber": "Enter registration number",
+        "website": "https://www.example.com"
+      }
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Contact details",
+      "heading": "Contact Details",
+      "description": "Provide your company's contact information and address.",
+      "email": "Business Email",
+      "phone": "Phone Number",
+      "address": "Business Address",
+      "street": "Street Address",
+      "city": "City",
+      "state": "State",
+      "zipCode": "ZIP Code",
+      "country": "Country",
+      "placeholders": {
+        "email": "business@company.com",
+        "phone": "+1 (555) 123-4567",
+        "street": "123 Business St, Suite 100",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "10001",
+        "country": "Select Country"
+      },
+      "countries": {
+        "US": "United States",
+        "CA": "Canada",
+        "GB": "United Kingdom",
+        "DE": "Germany",
+        "FR": "France",
+        "AU": "Australia",
+        "JP": "Japan",
+        "IN": "India"
+      }
+    },
+    "classification": {
+      "title": "Classification",
+      "subtitle": "Business type",
+      "heading": "Business Classification",
+      "description": "Help us understand your business better by categorizing your services and expertise.",
+      "categories": "Business Categories",
+      "sectors": "Business Sectors",
+      "description_field": "Company Description",
+      "keywords": "Keywords & Tags",
+      "placeholders": {
+        "categories": "Select business categories...",
+        "sectors": "Select business sectors...",
+        "description": "Describe your company's mission, services, and value proposition...",
+        "keywords": "Add relevant keywords..."
+      },
+      "characterCount": "{{count}}/500 characters"
+    },
+    "documents": {
+      "title": "Documents",
+      "subtitle": "Legal compliance",
+      "heading": "Documents & Compliance",
+      "description": "Upload required documents and accept terms and conditions.",
+      "upload": "Company Documents",
+      "uploadDescription": "Click to upload or drag and drop",
+      "uploadFormats": "PDF, DOC, DOCX, JPG, PNG up to 10MB each",
+      "compliance": "Legal Compliance",
+      "terms": "I accept the Terms and Conditions",
+      "privacy": "I accept the Privacy Policy",
+      "termsText": "By checking this box, you agree to our Terms of Service and acknowledge that you have read and understood our terms.",
+      "privacyText": "By checking this box, you consent to our Privacy Policy and agree to the collection and processing of your personal data.",
+      "requirements": {
+        "title": "Document Requirements",
+        "items": [
+          "Certificate of Incorporation or Articles of Organization",
+          "Business License (if applicable)",
+          "Tax Identification Number documentation",
+          "Proof of registered business address",
+          "Additional regulatory certificates (if applicable)"
+        ]
+      }
+    },
+    "additional": {
+      "title": "Additional",
+      "subtitle": "Extra details",
+      "heading": "Additional Information",
+      "description": "Complete your profile with additional details and account setup.",
+      "employeeCount": "Number of Employees",
+      "revenueRange": "Annual Revenue Range",
+      "accountSetup": "Account Setup",
+      "password": "Password",
+      "confirmPassword": "Confirm Password",
+      "passwordStrength": "Password Strength",
+      "almostThere": "🎉 Almost There!",
+      "almostThereText": "You're just one step away from completing your company registration. After this step, you'll be able to review all your information before final submission.",
+      "placeholders": {
+        "password": "Create a secure password",
+        "confirmPassword": "Confirm your password"
+      },
+      "passwordStrengthLabels": {
+        "veryWeak": "Very Weak",
+        "weak": "Weak",
+        "good": "Good",
+        "strong": "Strong"
+      },
+      "revenueRanges": [
+        "< $100K",
+        "$100K - $500K",
+        "$500K - $1M",
+        "$1M - $5M",
+        "$5M - $10M",
+        "$10M - $50M",
+        "$50M - $100M",
+        "$100M+"
+      ]
+    },
+    "review": {
+      "title": "Review",
+      "subtitle": "Final check",
+      "heading": "Review & Submit",
+      "description": "Please review all information before submitting your registration.",
+      "sections": {
+        "basic": "Basic Information",
+        "contact": "Contact Details",
+        "classification": "Business Classification",
+        "additional": "Additional Information",
+        "documents": "Uploaded Documents"
+      },
+      "readyToSubmit": "🚀 Ready to Submit!",
+      "readyToSubmitText": "Your company registration is complete and ready for submission. Once submitted, you'll receive a confirmation email with your registration details."
+    }
+  },
+  "success": {
+    "title": "Registration Submitted!",
+    "message": "Your company registration has been successfully submitted. You'll receive a confirmation email shortly.",
+    "submitAnother": "Submit Another Registration"
+  }
+}

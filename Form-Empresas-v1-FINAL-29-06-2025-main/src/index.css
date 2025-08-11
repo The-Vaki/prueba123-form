@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Responsive Horizontal Scrolling Container */
+.responsive-table-container {
+  /* Enable horizontal scrolling when content exceeds container width */
+  overflow-x: auto;
+  
+  /* Ensure container takes full available width */
+  width: 100%;
+  
+  /* Smooth scrolling behavior for better UX */
+  scroll-behavior: smooth;
+  
+  /* Hide scrollbar on webkit browsers while maintaining functionality */
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Optional: Custom scrollbar styling for webkit browsers */
+.responsive-table-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.responsive-table-container::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 4px;
+}
+
+.responsive-table-container::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+.responsive-table-container::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Responsive behavior for different screen sizes */
+@media (min-width: 1024px) {
+  .responsive-table-container {
+    /* On larger screens, ensure no unnecessary scrolling */
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 1023px) {
+  .responsive-table-container {
+    /* On smaller screens, always allow horizontal scrolling */
+    overflow-x: scroll;
+  }
+}
+
+@media (max-width: 768px) {
+  .responsive-table-container {
+    /* On mobile devices, ensure smooth touch scrolling */
+    overflow-x: scroll;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* Animated Tech Background Styles */
+@keyframes gradient-shift {
+  0% {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%);
+  }
+  25% {
+    background: linear-gradient(135deg, #1e293b 0%, #1d4ed8 50%, #4338ca 100%);
+  }
+  50% {
+    background: linear-gradient(135deg, #334155 0%, #2563eb 50%, #6366f1 100%);
+  }
+  75% {
+    background: linear-gradient(135deg, #1e293b 0%, #1d4ed8 50%, #4338ca 100%);
+  }
+  100% {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #312e81 100%);
+  }
+}
+
+@keyframes gradient-pulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.animate-gradient-shift {
+  animation: gradient-shift 12s ease-in-out infinite;
+}
+
+.animate-gradient-pulse {
+  animation: gradient-pulse 8s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 15s ease-in-out infinite;
+}

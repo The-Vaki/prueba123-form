@@ -1,0 +1,188 @@
+{
+  "common": {
+    "next": "Weiter",
+    "previous": "Zurück",
+    "save": "Fortschritt speichern",
+    "submit": "Registrierung einreichen",
+    "reset": "Formular zurücksetzen",
+    "required": "Erforderlich",
+    "optional": "Optional",
+    "loading": "Wird geladen...",
+    "error": "Fehler",
+    "success": "Erfolg"
+  },
+  "navigation": {
+    "step": "Schritt {{current}} von {{total}}"
+  },
+  "form": {
+    "title": "Unternehmensregistrierung",
+    "subtitle": "Vervollständigen Sie Ihre Unternehmensregistrierung in 6 einfachen Schritten",
+    "resetConfirm": "Sind Sie sicher, dass Sie das Formular zurücksetzen möchten? Alle Daten gehen verloren.",
+    "validation": {
+      "required": "Dieses Feld ist erforderlich",
+      "email": "Bitte geben Sie eine gültige E-Mail-Adresse ein",
+      "phone": "Bitte geben Sie eine gültige Telefonnummer ein",
+      "password": {
+        "minLength": "Das Passwort muss mindestens 8 Zeichen lang sein",
+        "noMatch": "Passwörter stimmen nicht überein"
+      },
+      "categories": "Bitte wählen Sie mindestens eine Geschäftskategorie aus",
+      "sectors": "Bitte wählen Sie mindestens einen Geschäftsbereich aus",
+      "terms": "Sie müssen die Allgemeinen Geschäftsbedingungen akzeptieren",
+      "privacy": "Sie müssen die Datenschutzrichtlinie akzeptieren"
+    }
+  },
+  "steps": {
+    "basic": {
+      "title": "Grunddaten",
+      "subtitle": "Unternehmensdaten",
+      "heading": "Grundlegende Unternehmensinformationen",
+      "description": "Beginnen wir mit den wesentlichen Details zu Ihrem Unternehmen.",
+      "companyName": "Firmenname",
+      "registrationNumber": "Registrierungsnummer",
+      "establishmentDate": "Gründungsdatum",
+      "website": "Website",
+      "companySize": "Unternehmensgröße",
+      "sizes": {
+        "startup": "Startup (1-10 Mitarbeiter)",
+        "small": "Klein (11-50 Mitarbeiter)",
+        "medium": "Mittel (51-250 Mitarbeiter)",
+        "large": "Groß (251-1000 Mitarbeiter)",
+        "enterprise": "Konzern (1000+ Mitarbeiter)"
+      },
+      "placeholders": {
+        "companyName": "Geben Sie Ihren Firmennamen ein",
+        "registrationNumber": "Registrierungsnummer eingeben",
+        "website": "https://www.beispiel.de"
+      }
+    },
+    "contact": {
+      "title": "Kontakt",
+      "subtitle": "Kontaktdaten",
+      "heading": "Kontaktdaten",
+      "description": "Geben Sie die Kontaktinformationen und Adresse Ihres Unternehmens an.",
+      "email": "Geschäfts-E-Mail",
+      "phone": "Telefonnummer",
+      "address": "Geschäftsadresse",
+      "street": "Straßenadresse",
+      "city": "Stadt",
+      "state": "Bundesland",
+      "zipCode": "Postleitzahl",
+      "country": "Land",
+      "placeholders": {
+        "email": "unternehmen@firma.de",
+        "phone": "+49 (555) 123-4567",
+        "street": "Geschäftsstraße 123, Büro 100",
+        "city": "Berlin",
+        "state": "Berlin",
+        "zipCode": "10115",
+        "country": "Land auswählen"
+      },
+      "countries": {
+        "US": "Vereinigte Staaten",
+        "CA": "Kanada",
+        "GB": "Vereinigtes Königreich",
+        "DE": "Deutschland",
+        "FR": "Frankreich",
+        "AU": "Australien",
+        "JP": "Japan",
+        "IN": "Indien"
+      }
+    },
+    "classification": {
+      "title": "Klassifizierung",
+      "subtitle": "Geschäftstyp",
+      "heading": "Geschäftsklassifizierung",
+      "description": "Helfen Sie uns, Ihr Unternehmen besser zu verstehen, indem Sie Ihre Dienstleistungen und Expertise kategorisieren.",
+      "categories": "Geschäftskategorien",
+      "sectors": "Geschäftsbereiche",
+      "description_field": "Unternehmensbeschreibung",
+      "keywords": "Schlüsselwörter und Tags",
+      "placeholders": {
+        "categories": "Geschäftskategorien auswählen...",
+        "sectors": "Geschäftsbereiche auswählen...",
+        "description": "Beschreiben Sie die Mission, Dienstleistungen und das Wertversprechen Ihres Unternehmens...",
+        "keywords": "Relevante Schlüsselwörter hinzufügen..."
+      },
+      "characterCount": "{{count}}/500 Zeichen"
+    },
+    "documents": {
+      "title": "Dokumente",
+      "subtitle": "Rechtliche Compliance",
+      "heading": "Dokumente und Compliance",
+      "description": "Laden Sie erforderliche Dokumente hoch und akzeptieren Sie die Allgemeinen Geschäftsbedingungen.",
+      "upload": "Unternehmensdokumente",
+      "uploadDescription": "Zum Hochladen klicken oder per Drag & Drop",
+      "uploadFormats": "PDF, DOC, DOCX, JPG, PNG bis zu 10MB pro Datei",
+      "compliance": "Rechtliche Compliance",
+      "terms": "Ich akzeptiere die Allgemeinen Geschäftsbedingungen",
+      "privacy": "Ich akzeptiere die Datenschutzrichtlinie",
+      "termsText": "Durch Ankreuzen dieses Kästchens stimmen Sie unseren Nutzungsbedingungen zu und bestätigen, dass Sie unsere Bedingungen gelesen und verstanden haben.",
+      "privacyText": "Durch Ankreuzen dieses Kästchens stimmen Sie unserer Datenschutzrichtlinie zu und willigen in die Erhebung und Verarbeitung Ihrer personenbezogenen Daten ein.",
+      "requirements": {
+        "title": "Dokumentenanforderungen",
+        "items": [
+          "Gründungsurkunde oder Gesellschaftsvertrag",
+          "Gewerbeschein (falls zutreffend)",
+          "Steuerliche Identifikationsnummer-Dokumentation",
+          "Nachweis der registrierten Geschäftsadresse",
+          "Zusätzliche behördliche Zertifikate (falls zutreffend)"
+        ]
+      }
+    },
+    "additional": {
+      "title": "Zusätzlich",
+      "subtitle": "Weitere Details",
+      "heading": "Zusätzliche Informationen",
+      "description": "Vervollständigen Sie Ihr Profil mit zusätzlichen Details und Kontoeinrichtung.",
+      "employeeCount": "Anzahl der Mitarbeiter",
+      "revenueRange": "Jährlicher Umsatzbereich",
+      "accountSetup": "Kontoeinrichtung",
+      "password": "Passwort",
+      "confirmPassword": "Passwort bestätigen",
+      "passwordStrength": "Passwortstärke",
+      "almostThere": "🎉 Fast geschafft!",
+      "almostThereText": "Sie sind nur noch einen Schritt von der Vollendung Ihrer Unternehmensregistrierung entfernt. Nach diesem Schritt können Sie alle Ihre Informationen vor der endgültigen Einreichung überprüfen.",
+      "placeholders": {
+        "password": "Sicheres Passwort erstellen",
+        "confirmPassword": "Passwort bestätigen"
+      },
+      "passwordStrengthLabels": {
+        "veryWeak": "Sehr schwach",
+        "weak": "Schwach",
+        "good": "Gut",
+        "strong": "Stark"
+      },
+      "revenueRanges": [
+        "< $100K",
+        "$100K - $500K",
+        "$500K - $1M",
+        "$1M - $5M",
+        "$5M - $10M",
+        "$10M - $50M",
+        "$50M - $100M",
+        "$100M+"
+      ]
+    },
+    "review": {
+      "title": "Überprüfung",
+      "subtitle": "Abschlusskontrolle",
+      "heading": "Überprüfen und Einreichen",
+      "description": "Bitte überprüfen Sie alle Informationen vor der Einreichung Ihrer Registrierung.",
+      "sections": {
+        "basic": "Grundlegende Informationen",
+        "contact": "Kontaktdaten",
+        "classification": "Geschäftsklassifizierung",
+        "additional": "Zusätzliche Informationen",
+        "documents": "Hochgeladene Dokumente"
+      },
+      "readyToSubmit": "🚀 Bereit zum Einreichen!",
+      "readyToSubmitText": "Ihre Unternehmensregistrierung ist vollständig und bereit zur Einreichung. Nach der Einreichung erhalten Sie eine Bestätigungs-E-Mail mit Ihren Registrierungsdetails."
+    }
+  },
+  "success": {
+    "title": "Registrierung eingereicht!",
+    "message": "Ihre Unternehmensregistrierung wurde erfolgreich eingereicht. Sie erhalten in Kürze eine Bestätigungs-E-Mail.",
+    "submitAnother": "Weitere Registrierung einreichen"
+  }
+}

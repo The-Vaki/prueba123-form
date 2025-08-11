@@ -1,0 +1,194 @@
+{
+  "common": {
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "save": "Guardar Progreso",
+    "submit": "Enviar Registro",
+    "reset": "Restablecer Formulario",
+    "required": "Requerido",
+    "optional": "Opcional",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito"
+  },
+  "navigation": {
+    "step": "Paso {{current}} de {{total}}"
+  },
+  "form": {
+    "title": "Registro de Empresa",
+    "subtitle": "Complete el registro de su empresa en 6 sencillos pasos",
+    "resetConfirm": "¿Está seguro de que desea restablecer el formulario? Se perderán todos los datos.",
+    "validation": {
+      "required": "Este campo es requerido",
+      "email": "Por favor ingrese una dirección de correo válida",
+      "phone": "Por favor ingrese un número de teléfono válido en formato +XX-XXX-XXXXXXX",
+      "url": "Por favor ingrese una URL válida",
+      "cuit": "Por favor ingrese un CUIT válido en formato XX-XXXXXXXX-X",
+      "dni": "Por favor ingrese un DNI válido",
+      "maxLength": "Máximo {{max}} caracteres permitidos",
+      "password": {
+        "minLength": "La contraseña debe tener al menos 8 caracteres",
+        "complexity": "La contraseña debe incluir mayúsculas, minúsculas, números y caracteres especiales",
+        "noMatch": "Las contraseñas no coinciden"
+      },
+      "categories": "Por favor seleccione al menos una categoría de negocio",
+      "maxCategories": "Máximo {{max}} categorías permitidas",
+      "industries": "Por favor seleccione al menos un sector de negocio",
+      "maxIndustries": "Máximo {{max}} sectores permitidos",
+      "maxKeywords": "Máximo {{max}} palabras clave permitidas",
+      "terms": "Debe aceptar los términos y condiciones",
+      "privacy": "Debe aceptar la política de privacidad"
+    }
+  },
+  "steps": {
+    "basic": {
+      "title": "Info Básica",
+      "subtitle": "Datos básicos",
+      "heading": "Información Básica de la Empresa",
+      "description": "Comencemos con los detalles esenciales sobre su empresa.",
+      "companyName": "Nombre de la Empresa",
+      "cuit": "CUIT",
+      "legalName": "Razón Social",
+      "website": "Sitio Web",
+      "cuitFormat": "Formato: XX-XXXXXXXX-X",
+      "placeholders": {
+        "companyName": "Ingrese el nombre comercial de su empresa",
+        "cuit": "20-12345678-9",
+        "legalName": "Ingrese la razón social completa",
+        "website": "https://www.ejemplo.com"
+      },
+      "info": {
+        "title": "Información Importante",
+        "description": "Asegúrese de que todos los datos coincidan exactamente con los documentos oficiales de su empresa."
+      }
+    },
+    "contact": {
+      "title": "Contacto",
+      "subtitle": "Detalles de contacto",
+      "heading": "Detalles de Contacto",
+      "description": "Proporcione la información de contacto y dirección de su empresa.",
+      "businessEmail": "Correo Empresarial",
+      "phoneNumber": "Número de Teléfono",
+      "address": "Dirección Empresarial",
+      "street": "Dirección",
+      "city": "Ciudad",
+      "state": "Provincia",
+      "postalCode": "Código Postal",
+      "country": "País",
+      "phoneFormat": "Formato: +XX-XXX-XXXXXXX",
+      "placeholders": {
+        "businessEmail": "empresa@compania.com",
+        "phoneNumber": "+54-11-1234567",
+        "street": "Av. Corrientes 1234, Piso 5, Oficina A",
+        "city": "Buenos Aires",
+        "state": "Seleccionar Provincia",
+        "postalCode": "C1043AAZ"
+      }
+    },
+    "representative": {
+      "title": "Representante",
+      "subtitle": "Representante legal",
+      "heading": "Representante de la Empresa",
+      "description": "Información del representante legal autorizado de la empresa.",
+      "name": "Nombre Completo",
+      "position": "Cargo",
+      "dni": "DNI",
+      "email": "Correo Electrónico",
+      "phone": "Teléfono",
+      "dniFormat": "Formato: XX.XXX.XXX",
+      "phoneFormat": "Formato: +XX-XXX-XXXXXXX",
+      "placeholders": {
+        "name": "Juan Carlos Pérez",
+        "position": "Director General",
+        "dni": "12.345.678",
+        "email": "representante@empresa.com",
+        "phone": "+54-11-1234567"
+      },
+      "info": {
+        "title": "Representante Legal",
+        "description": "Esta persona será el contacto principal y tendrá autoridad legal para actuar en nombre de la empresa."
+      }
+    },
+    "classification": {
+      "title": "Clasificación",
+      "subtitle": "Tipo de negocio",
+      "heading": "Clasificación Empresarial",
+      "description": "Ayúdanos a entender mejor su negocio categorizando sus servicios y experiencia.",
+      "categories": "Categorías de Negocio",
+      "industries": "Sectores de Negocio",
+      "description_field": "Descripción de la Empresa",
+      "keywords": "Palabras Clave",
+      "maxCategories": "máximo 3",
+      "maxIndustries": "máximo 5",
+      "maxKeywords": "máximo 10",
+      "placeholders": {
+        "categories": "Seleccionar categorías de negocio...",
+        "industries": "Seleccionar sectores de negocio...",
+        "description": "Describa la misión, servicios y propuesta de valor de su empresa...",
+        "keywords": "Agregar palabras clave relevantes..."
+      },
+      "info": {
+        "title": "Clasificación Precisa",
+        "description": "Una clasificación precisa ayudará a conectar su empresa con las oportunidades y clientes correctos."
+      }
+    },
+    "security": {
+      "title": "Seguridad",
+      "subtitle": "Seguridad y confirmación",
+      "heading": "Seguridad y Confirmación",
+      "description": "Configure la seguridad de su cuenta y confirme los términos legales.",
+      "accountSetup": "Configuración de Cuenta",
+      "password": "Contraseña",
+      "confirmPassword": "Confirmar Contraseña",
+      "passwordStrength": "Fortaleza de Contraseña",
+      "compliance": "Cumplimiento Legal",
+      "terms": "Acepto los Términos y Condiciones",
+      "privacy": "Acepto la Política de Privacidad",
+      "termsText": "Al marcar esta casilla, acepta nuestros Términos de Servicio y reconoce que ha leído y entendido nuestros términos.",
+      "privacyText": "Al marcar esta casilla, consiente nuestra Política de Privacidad y acepta la recopilación y procesamiento de sus datos personales.",
+      "almostThere": "🎉 ¡Casi Terminamos!",
+      "almostThereText": "Está a solo un paso de completar el registro de su empresa. Después de este paso, podrá revisar toda su información antes del envío final.",
+      "placeholders": {
+        "password": "Crear una contraseña segura",
+        "confirmPassword": "Confirmar su contraseña"
+      },
+      "passwordStrengthLabels": {
+        "veryWeak": "Muy Débil",
+        "weak": "Débil",
+        "good": "Buena",
+        "strong": "Fuerte"
+      },
+      "passwordRequirements": {
+        "title": "Requisitos de Contraseña:",
+        "minLength": "Mínimo 8 caracteres",
+        "uppercase": "Al menos una letra mayúscula",
+        "lowercase": "Al menos una letra minúscula",
+        "numbers": "Al menos un número",
+        "special": "Al menos un carácter especial (@$!%*?&)"
+      },
+      "passwordSet": "Contraseña configurada correctamente",
+      "termsAccepted": "Términos y condiciones aceptados",
+      "privacyAccepted": "Política de privacidad aceptada"
+    },
+    "review": {
+      "title": "Revisar",
+      "subtitle": "Verificación final",
+      "heading": "Revisar y Enviar",
+      "description": "Por favor revise toda la información antes de enviar su registro.",
+      "sections": {
+        "basic": "Información Básica",
+        "contact": "Detalles de Contacto",
+        "representative": "Representante de la Empresa",
+        "classification": "Clasificación Empresarial",
+        "security": "Seguridad y Confirmación"
+      },
+      "readyToSubmit": "🚀 ¡Listo para Enviar!",
+      "readyToSubmitText": "Su registro empresarial está completo y listo para envío. Una vez enviado, recibirá un correo de confirmación con los detalles de su registro."
+    }
+  },
+  "success": {
+    "title": "¡Registro Enviado!",
+    "message": "Su registro empresarial ha sido enviado exitosamente. Recibirá un correo de confirmación en breve.",
+    "submitAnother": "Enviar Otro Registro"
+  }
+}
